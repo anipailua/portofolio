@@ -1,59 +1,290 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-	<title> Portofolio Pribadi </title>
-	<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Creative Space</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-	<header class="navbar">
-	<h2> Portofolio </h2>
-<nav>
-	<a href="#beranda">Beranda</a>
-	<a href="#tentang">Tentang</a>
-	<a href="#keahlian">Keahlian</a>
-	<a href="#kontak">Kontak</a>
-</nav>
-</header>
 
-<main>
-<section id="beranda" class="hero">
-<div>
-	<h1> Halo, Saya <span> Auliaa </span> </h1>
-	<h3> Pelajar & Calon Web Developer </h3>
-	<p> Selamat datang di website portofolio pribadi saya. Saya senang belajar teknilogi dan desain website. </p>
-	<a href="#tentang" class="button"> Kenali saya </a>
-</div>
+    <div class="background-shapes">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
 
-	<img src="0974bdaa9f61a3afc1fb004984fb9a37.jpg" alt="Foto Profil">
-</section>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#home" class="logo">my<span>portfolio.</span></a>
 
-<section>
-	<h2> Tentang saya </h2>
-	<p> Perkenalkan, nama saya Aulia. Saya adalah siswa dari SMK Darussalam Makassar. Saya tertarik mempelajari teknologi, komputer, dan pembuatan website. </p>
-</section>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-<section id="keahlian">
-	<h2> Keahlian saya </h2>
-	<div class="cards">
-	<div class="card">
-	<h3>HTML</h3>
-	<p> Tidur cepat, bangun lambat. </p>
-</div>
-</div>
-</section>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
 
-<section id="kontak">
-	<h2> Kontak saya </h2>
-	<p> Github : github.com/anipailua /</p>
-	<p> WA : https://wa.me/6281524064809 </p>
-</section>
-</main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="badge">✿ welcome to my space ✿</p>
 
-<footter>
-	<p> 2026 Portofolio Pribadi </p>
-</footter>
+            <h1>Hello, I'm <span>Nama Kamu!</span></h1>
 
+            <h2>I'm a <span class="typing" id="typing"></span></h2>
+
+            <p class="description">
+                Welcome to my little creative space!
+                I love exploring technology, designing,
+                creating something new, and learning every day.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn-primary">Explore me ♡</a>
+                <a href="#contact" class="btn-secondary">Contact me</a>
+            </div>
+
+            <div class="social">
+                <a href="https://github.com/" target="_blank">GitHub ↗</a>
+                <a href="https://instagram.com/" target="_blank">Instagram ↗</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="profile-card">
+                <div class="profile-icon">🌷</div>
+                <p class="small-text">a little introduction</p>
+                <h3>Creative & Curious</h3>
+                <p>
+                    Turning ideas into something
+                    beautiful and meaningful.
+                </p>
+                <div class="decor">♡ ✦ ♡</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="section-heading">
+            <p class="badge">✿ get to know me ✿</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-card">
+            <div class="about-icon">🎀</div>
+
+            <div class="about-content">
+                <h3>Who am I?</h3>
+
+                <p>
+                    Halo! Aku <strong>Nama Kamu</strong>, seorang pelajar
+                    jurusan Rekayasa Perangkat Lunak yang tertarik
+                    dengan dunia teknologi, desain, dan kreativitas.
+                    Aku suka belajar hal baru, mengembangkan ide,
+                    dan mencoba berbagai hal yang bisa membuatku berkembang.
+                </p>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span>📍</span>
+                        <div>
+                            <small>Address</small>
+                            <p>Alamat kamu</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>🎓</span>
+                        <div>
+                            <small>Education</small>
+                            <p>SMK - RPL</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>💌</span>
+                        <div>
+                            <small>Email</small>
+                            <p>emailkamu@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>✨</span>
+                        <div>
+                            <small>Hobby</small>
+                            <p>Design & Editing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="section-heading">
+            <p class="badge">✿ things i can do ✿</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Programming</h3>
+                <p>HTML, CSS, JavaScript</p>
+                <div class="skill-bar">
+                    <div class="bar" style="width:65%"></div>
+                </div>
+                <small>Learning & developing</small>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Graphic Design</h3>
+                <p>Poster, layout, visual design</p>
+                <div class="skill-bar">
+                    <div class="bar" style="width:80%"></div>
+                </div>
+                <small>Creative thinking</small>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎬</div>
+                <h3>Editing</h3>
+                <p>Video & photo editing</p>
+                <div class="skill-bar">
+                    <div class="bar" style="width:75%"></div>
+                </div>
+                <small>Visual creativity</small>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🍪</div>
+                <h3>Baking</h3>
+                <p>Cookies & brownies</p>
+                <div class="skill-bar">
+                    <div class="bar" style="width:70%"></div>
+                </div>
+                <small>Creative experiments</small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="section-heading">
+            <p class="badge">✿ little things i've made ✿</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-cover cover1">🎨</div>
+                <div class="project-info">
+                    <span class="project-tag">Graphic Design</span>
+                    <h3>Creative Poster</h3>
+                    <p>
+                        Sebuah karya desain poster
+                        yang dibuat dengan kreativitas.
+                    </p>
+                    <button onclick="showProject('Creative Poster')">
+                        See details ↗
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-cover cover2">💻</div>
+                <div class="project-info">
+                    <span class="project-tag">Web Development</span>
+                    <h3>My First Website</h3>
+                    <p>
+                        Website sederhana yang dibuat
+                        menggunakan HTML dan CSS.
+                    </p>
+                    <button onclick="showProject('My First Website')">
+                        See details ↗
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-cover cover3">🎥</div>
+                <div class="project-info">
+                    <span class="project-tag">Video Editing</span>
+                    <h3>Creative Video</h3>
+                    <p>
+                        Proyek editing video dengan
+                        berbagai efek dan transisi.
+                    </p>
+                    <button onclick="showProject('Creative Video')">
+                        See details ↗
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="section-heading">
+            <p class="badge">✿ let's connect ✿</p>
+            <h2>Contact <span>Me</span></h2>
+            <p class="contact-desc">
+                Wanna say hello? Feel free to reach out!
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <small>Email</small>
+                    <p>emailkamu@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📱</span>
+                <div>
+                    <small>Instagram</small>
+                    <p>@usernamekamu</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🐱</span>
+                <div>
+                    <small>GitHub</small>
+                    <p>github.com/usernamekamu</p>
+                </div>
+            </div>
+
+            <a class="btn-primary contact-btn"
+               href="mailto:emailkamu@gmail.com">
+               Send me an email ♡
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with ♡ and a little bit of creativity.</p>
+        <p>© 2026 My Portfolio</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
